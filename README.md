@@ -1,4 +1,1 @@
-- 👋 Hola, Soy @carol-arias y soy profesora de matemática. Recientemente cursé un máster de técnicas estadísticas lo que me motivó mucho a incursionar en el mundo de la programación y los datos. 
-- 🌱 Aprendí programación con Python en el Bootcamp de Coding Dojo como becaria del Banco Chile.
-- 👩🏽‍🏫 Actualmente me desempeño como docente de Matemática y Física de forma virtual.
-- 📫 Si quieres puedes enviarme un email a cparias1@uc.cl para charlar! 
+
